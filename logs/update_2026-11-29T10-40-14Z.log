@@ -1,0 +1,6 @@
+2026-11-29T10:40:14Z INFO Logging to /tmp/logs/update_2026-11-29T10-40-14Z.log.
+2026-11-29T10:40:14Z INFO Update valid-nwb-file-to-number-of-groups (base directory /tmp).
+2026-11-29T10:40:17Z INFO Processing 0 items (222780 already recorded).
+2026-11-29T10:40:17Z INFO Wrote 222780 records to /tmp/derivatives/valid_nwb_file_to_number_of_groups.zarr (0 new, 0 failed) in 0.0 min (peak memory 208 MiB).
+2026-11-29T10:40:17Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-11-29T10:40:18Z INFO Progress: 222,715 of 222,715 candidates recorded (100.0%).
