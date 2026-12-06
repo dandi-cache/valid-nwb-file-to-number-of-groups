@@ -1,0 +1,20 @@
+2026-12-06T01:47:32Z INFO Logging to /tmp/logs/update_2026-12-06T01-47-32Z.log.
+2026-12-06T01:47:32Z INFO Update valid-nwb-file-to-number-of-groups (base directory /tmp).
+2026-12-06T01:47:33Z INFO Processing 14 items (226244 already recorded).
+2026-12-06T01:47:35Z INFO [1/14] 13e6e428-21cf-48cf-b2ec-d256af8a0903: 32 groups; 1.7 s; peak memory 209 MiB.
+2026-12-06T01:47:36Z INFO [2/14] 17572e0e-5f9b-4c99-8d5b-64864ee8d7db: 32 groups; 1.4 s; peak memory 209 MiB.
+2026-12-06T01:47:38Z INFO [3/14] 1965c993-121b-4a42-b6ad-9640dc5a85cb: 32 groups; 1.5 s; peak memory 209 MiB.
+2026-12-06T01:47:39Z INFO [4/14] 220cd828-b112-4b86-b60d-1a3821115909: 32 groups; 1.6 s; peak memory 209 MiB.
+2026-12-06T01:47:41Z INFO [5/14] 2bc38044-e4ad-4e5e-a8a0-8e6d9901726b: 32 groups; 1.4 s; peak memory 209 MiB.
+2026-12-06T01:47:42Z INFO [6/14] 2bc47eb3-7553-4a65-90ab-46d32f766f6b: 32 groups; 1.5 s; peak memory 209 MiB.
+2026-12-06T01:47:44Z INFO [7/14] 2bf158d9-afea-4e1a-8c75-553ca4cadd68: 32 groups; 1.4 s; peak memory 209 MiB.
+2026-12-06T01:47:45Z INFO [8/14] 2c02ab9d-35c0-4e17-8bd7-a95f6624e3e6: 32 groups; 1.4 s; peak memory 209 MiB.
+2026-12-06T01:47:46Z INFO [9/14] 2c0607ca-a2ad-4f80-b273-ab5c6fc5ba72: 32 groups; 1.3 s; peak memory 209 MiB.
+2026-12-06T01:48:25Z INFO [10/14] 2c122c0c-7251-4711-8298-a10b5605fe52: 38 groups; 38.5 s; peak memory 233 MiB.
+2026-12-06T01:49:12Z INFO [11/14] a44eb19e-9ed4-40fa-a8d5-7f9546de9e3e: 82 groups; 46.8 s; peak memory 236 MiB.
+2026-12-06T01:49:13Z INFO [12/14] b23ad2fd-5b2f-48a9-971c-43019e325f3a: 32 groups; 1.4 s; peak memory 236 MiB.
+2026-12-06T01:49:15Z INFO [13/14] bc795ae9-0a4f-4719-883a-ebc4575c1fc4: 32 groups; 1.5 s; peak memory 236 MiB.
+2026-12-06T01:49:16Z INFO [14/14] bef56755-83f0-447f-91e3-08f9a4e07c36: 32 groups; 1.5 s; peak memory 236 MiB.
+2026-12-06T01:49:16Z INFO Wrote 226258 records to /tmp/derivatives/valid_nwb_file_to_number_of_groups.zarr (14 new, 0 failed) in 1.7 min (peak memory 330 MiB).
+2026-12-06T01:49:16Z INFO Batch summary: considered=14 new=14 failed=0 left=0 stopped=none
+2026-12-06T01:49:16Z INFO Progress: 226,185 of 226,185 candidates recorded (100.0%).
