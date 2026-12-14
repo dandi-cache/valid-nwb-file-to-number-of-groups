@@ -1,0 +1,82 @@
+2026-12-14T01:07:30Z INFO Logging to /tmp/logs/update_2026-12-14T01-07-30Z.log.
+2026-12-14T01:07:30Z INFO Update valid-nwb-file-to-number-of-groups (base directory /tmp).
+2026-12-14T01:07:32Z INFO Processing 75 items (235744 already recorded).
+2026-12-14T01:07:34Z INFO [1/75] 0002dd33-149f-4953-a838-fd863ba3352a: 34 groups; 2.6 s; peak memory 211 MiB.
+2026-12-14T01:07:36Z INFO [2/75] 06223f40-354e-4563-a2e0-c6e97d9a8cf6: 34 groups; 1.5 s; peak memory 211 MiB.
+2026-12-14T01:07:38Z INFO [3/75] 08252227-d037-47f6-9387-7e5038d94218: 34 groups; 2.0 s; peak memory 211 MiB.
+2026-12-14T01:07:40Z INFO [4/75] 09a406ce-9097-4c4d-88f2-865e6bd6c71e: 34 groups; 2.5 s; peak memory 211 MiB.
+2026-12-14T01:07:42Z INFO [5/75] 0b4b8223-9ebd-4123-8b3f-03e06a0f620b: 34 groups; 2.1 s; peak memory 211 MiB.
+2026-12-14T01:07:44Z INFO [6/75] 1933a1dc-0f16-4acd-b741-36c0c4cbd072: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:07:46Z INFO [7/75] 1cd0bc88-66e5-4130-9e0c-7325bb3d83c9: 33 groups; 1.4 s; peak memory 211 MiB.
+2026-12-14T01:07:48Z INFO [8/75] 1da9a25b-5b68-41fd-b1a7-038bdcad75e9: 34 groups; 2.3 s; peak memory 211 MiB.
+2026-12-14T01:07:50Z INFO [9/75] 1e768d15-18f9-46b1-91b0-11d690635a5a: 34 groups; 1.7 s; peak memory 211 MiB.
+2026-12-14T01:07:51Z INFO [10/75] 24eb0425-64b3-4063-8fd5-7eb159e963ca: 34 groups; 1.7 s; peak memory 211 MiB.
+2026-12-14T01:07:53Z INFO [11/75] 2bf36b03-2b43-4170-873d-a23f8fe9ade5: 34 groups; 2.1 s; peak memory 211 MiB.
+2026-12-14T01:07:56Z INFO [12/75] 2d48f906-e4d1-48ca-b8f1-0b092d479d84: 34 groups; 2.2 s; peak memory 211 MiB.
+2026-12-14T01:07:58Z INFO [13/75] 2e23f696-aa48-4c17-ae4d-0ff3978f490c: 34 groups; 2.5 s; peak memory 211 MiB.
+2026-12-14T01:08:00Z INFO [14/75] 30367d0a-96fe-47fa-b1d6-c8ed0c681b24: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:08:02Z INFO [15/75] 368e7b65-88de-4fe4-9d7e-7a4bfe71cc7e: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:08:04Z INFO [16/75] 3806961e-cf6c-421e-9e3b-8902fbd93760: 34 groups; 2.0 s; peak memory 211 MiB.
+2026-12-14T01:08:05Z INFO [17/75] 432e840b-5d86-437c-adb9-bb2abc73a062: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:08:07Z INFO [18/75] 4481cf21-949c-45e5-b4f1-25656e5df978: 34 groups; 2.0 s; peak memory 211 MiB.
+2026-12-14T01:08:09Z INFO [19/75] 47b2e2a3-11c9-466b-96d8-85f13f918ca1: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:08:11Z INFO [20/75] 47ef2995-9312-48df-9214-4f9f7e280fc9: 34 groups; 1.7 s; peak memory 211 MiB.
+2026-12-14T01:08:13Z INFO [21/75] 481b5cec-283d-4b50-b6a3-7743b80478ce: 33 groups; 2.4 s; peak memory 211 MiB.
+2026-12-14T01:08:15Z INFO [22/75] 48fcd7e7-2172-4002-a74e-31238cf6fb9c: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:08:17Z INFO [23/75] 49197ec9-25e1-4ed9-a795-cb72e6f219bb: 34 groups; 2.1 s; peak memory 211 MiB.
+2026-12-14T01:08:18Z INFO [24/75] 4bc5a36f-6da5-4f84-a6da-8f6274617c1d: 34 groups; 1.5 s; peak memory 211 MiB.
+2026-12-14T01:08:20Z INFO [25/75] 522e8828-30f8-4db3-88a6-1685d903f5d3: 33 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:08:23Z INFO [26/75] 54cb0f3c-1e05-4611-a814-7e90497a87d6: 34 groups; 2.3 s; peak memory 211 MiB.
+2026-12-14T01:08:24Z INFO [27/75] 57f9d007-796e-43fa-b337-3710d73226bc: 34 groups; 2.0 s; peak memory 211 MiB.
+2026-12-14T01:08:26Z INFO [28/75] 5a03f771-dacb-4fca-982c-a253af7392c7: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:08:28Z INFO [29/75] 5b2bf398-99bc-46b7-bb2c-35c5b730f126: 34 groups; 2.1 s; peak memory 211 MiB.
+2026-12-14T01:08:30Z INFO [30/75] 5b67d204-ee57-4c8c-be99-c908069ba261: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:08:32Z INFO [31/75] 63210ff5-37ac-40da-b27b-f21777cdf4ed: 34 groups; 2.0 s; peak memory 211 MiB.
+2026-12-14T01:08:34Z INFO [32/75] 702e327a-04d6-4013-964c-f56f85affaca: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:08:36Z INFO [33/75] 794fe8a1-14d5-42ff-afba-d971aa1c6a7a: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:08:37Z INFO [34/75] 7c099e6f-5768-496c-8cc6-f819204c947f: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:08:39Z INFO [35/75] 8762c644-88a3-404e-9d0f-6ee475686799: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:08:41Z INFO [36/75] 88dbcee0-378a-4518-86e9-65417f2193eb: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:08:43Z INFO [37/75] 8a3f8b8d-8943-4477-a4f6-606bd368bf1f: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:08:45Z INFO [38/75] 8e092bd3-607c-4033-a9f0-38297b579702: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:08:47Z INFO [39/75] 91f49911-131e-4fa7-bf9f-a4a59947570f: 34 groups; 2.3 s; peak memory 211 MiB.
+2026-12-14T01:08:49Z INFO [40/75] 92a0f6e5-6a33-4167-b86d-53a2d6530081: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:08:52Z INFO [41/75] 934c2e61-5dd2-43ed-a480-41bd9cd2ce6d: 34 groups; 3.4 s; peak memory 211 MiB.
+2026-12-14T01:08:54Z INFO [42/75] 94a0138c-7892-44dd-baac-9e32e30fa720: 34 groups; 1.5 s; peak memory 211 MiB.
+2026-12-14T01:08:55Z INFO [43/75] 9a1b15be-7443-4d7c-9e53-302f21eea639: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:08:57Z INFO [44/75] 9ccfbb7e-7d0a-43eb-be5e-745fdf36f9f1: 34 groups; 1.7 s; peak memory 211 MiB.
+2026-12-14T01:08:59Z INFO [45/75] a6fec9b3-d863-471b-8df8-f0f9e3e6a938: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:09:01Z INFO [46/75] ac2b804c-37a8-4330-9cd9-3a6bde067749: 34 groups; 2.4 s; peak memory 211 MiB.
+2026-12-14T01:09:03Z INFO [47/75] adc76086-ad64-4573-a25d-179410f66625: 34 groups; 1.5 s; peak memory 211 MiB.
+2026-12-14T01:09:05Z INFO [48/75] ae4344fb-8a95-4513-bbd4-ef1a928a207a: 34 groups; 1.5 s; peak memory 211 MiB.
+2026-12-14T01:09:06Z INFO [49/75] b135056e-790c-49e7-97b0-27bcd1aca09f: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:09:08Z INFO [50/75] b1f8157b-0816-4ad6-afe8-97d41d4f137f: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:09:08Z INFO [50/75] b1f8157b-0816-4ad6-afe8-97d41d4f137f: checkpointed 235794 new records.
+2026-12-14T01:09:11Z INFO [51/75] b23f706c-8b51-442c-8cb3-5ffefc1da914: 34 groups; 2.3 s; peak memory 211 MiB.
+2026-12-14T01:09:12Z INFO [52/75] b245c2f6-d6f4-4fd0-bf10-6adcefc2e93f: 34 groups; 1.9 s; peak memory 211 MiB.
+2026-12-14T01:09:14Z INFO [53/75] b579062f-f8bd-4b1c-bac5-5336262c64f7: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:16Z INFO [54/75] b76c8faa-8639-4f65-a1d1-3b979153c50b: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:17Z INFO [55/75] b9453597-2e95-45da-9ef7-ce5ccd70e31c: 33 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:19Z INFO [56/75] bb25ad61-72fe-4fb1-9f39-aa559adc1a46: 34 groups; 1.4 s; peak memory 211 MiB.
+2026-12-14T01:09:20Z INFO [57/75] c901ffe3-cf32-4324-b40b-a6c1f536d463: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:23Z INFO [58/75] c96ff8ea-fa1a-424e-8f5e-21c433cb3fb4: 34 groups; 3.1 s; peak memory 211 MiB.
+2026-12-14T01:09:25Z INFO [59/75] cb58bf8b-ae53-4530-9d77-200cee0a3b57: 33 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:27Z INFO [60/75] d3f5c3d1-38b0-44aa-96b8-e2e15b520a38: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:09:29Z INFO [61/75] d4206b27-ea91-4811-8ad2-ec4131160c39: 34 groups; 1.7 s; peak memory 211 MiB.
+2026-12-14T01:09:30Z INFO [62/75] d8eb16d2-4320-475c-9092-07071fa800b8: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:32Z INFO [63/75] dd38d42b-08e7-4a22-b338-156499eea281: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:34Z INFO [64/75] de844aa0-24a0-432c-89d8-015d08f62241: 34 groups; 2.0 s; peak memory 211 MiB.
+2026-12-14T01:09:36Z INFO [65/75] e0a11e00-0d16-4009-9ca6-e45097343b8a: 34 groups; 2.4 s; peak memory 211 MiB.
+2026-12-14T01:09:38Z INFO [66/75] e520f2b7-35a0-4532-a8f4-2de44f31c7e8: 34 groups; 2.1 s; peak memory 211 MiB.
+2026-12-14T01:09:41Z INFO [67/75] e5a0b63a-192f-408b-b78f-ff56bab7fed6: 34 groups; 2.2 s; peak memory 211 MiB.
+2026-12-14T01:09:42Z INFO [68/75] e71b233c-706a-48e7-b16b-e99ec9cc2946: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:09:44Z INFO [69/75] e9f5e256-de9b-400c-82e9-c9ebddc89aed: 33 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:09:46Z INFO [70/75] f4995b1b-1409-4597-a95d-aee17ef07d26: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:09:47Z INFO [71/75] f4b00438-0783-4d96-8c0d-75fd2b0192ba: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:49Z INFO [72/75] f89450e6-cb5f-482e-bdae-a52229a6fcab: 34 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:51Z INFO [73/75] fb340266-b64e-4e5c-b890-13acc5d29227: 33 groups; 1.6 s; peak memory 211 MiB.
+2026-12-14T01:09:52Z INFO [74/75] fc04b45f-7680-4ec8-b0a8-7c73a82239f0: 34 groups; 1.5 s; peak memory 211 MiB.
+2026-12-14T01:09:54Z INFO [75/75] fe326983-4cdd-4ae3-a96a-8505b2defbd7: 34 groups; 1.8 s; peak memory 211 MiB.
+2026-12-14T01:09:54Z INFO Wrote 235819 records to /tmp/derivatives/valid_nwb_file_to_number_of_groups.zarr (75 new, 0 failed) in 2.4 min (peak memory 268 MiB).
+2026-12-14T01:09:54Z INFO Batch summary: considered=75 new=75 failed=0 left=0 stopped=none
+2026-12-14T01:09:54Z INFO Progress: 235,817 of 235,817 candidates recorded (100.0%).
