@@ -1,0 +1,15 @@
+2026-12-19T17:29:19Z INFO Logging to /tmp/logs/update_2026-12-19T17-29-19Z.log.
+2026-12-19T17:29:19Z INFO Update valid-nwb-file-to-number-of-groups (base directory /tmp).
+2026-12-19T17:29:21Z INFO Processing 9 items (246657 already recorded).
+2026-12-19T17:33:18Z INFO [1/9] f83c539b-4215-452c-9699-a6cff43422fb: 3222 groups; 236.7 s; peak memory 542 MiB.
+2026-12-19T17:33:19Z INFO [2/9] f8cd9a41-b0b3-47d0-ae7d-98863268046c: 22 groups; 1.2 s; peak memory 542 MiB.
+2026-12-19T17:35:40Z INFO [3/9] fae0761c-ae60-470c-af92-dc5beb4f1a73: 1768 groups; 141.4 s; peak memory 543 MiB.
+2026-12-19T17:35:43Z INFO [4/9] fb478797-8319-40c8-9c0e-f9410745ce3a: 30 groups; 2.7 s; peak memory 543 MiB.
+2026-12-19T17:35:44Z INFO [5/9] fcc404e3-c7be-485c-81fa-69093c7791a0: 22 groups; 1.3 s; peak memory 543 MiB.
+2026-12-19T17:36:52Z INFO [6/9] fd694846-5b16-4f12-8ff0-c61fb211f743: 873 groups; 67.4 s; peak memory 543 MiB.
+2026-12-19T17:36:53Z INFO [7/9] fe39a232-c369-4fb7-9a65-bfa1c1f273d6: 22 groups; 1.3 s; peak memory 543 MiB.
+2026-12-19T17:37:08Z INFO [8/9] fefdbedf-e980-4711-a613-c86eaa790d2a: 181 groups; 14.7 s; peak memory 543 MiB.
+2026-12-19T17:37:09Z INFO [9/9] ff469872-b6a2-42cd-8a8d-2843378bc50a: 22 groups; 1.2 s; peak memory 543 MiB.
+2026-12-19T17:37:09Z INFO Wrote 246666 records to /tmp/derivatives/valid_nwb_file_to_number_of_groups.zarr (9 new, 0 failed) in 7.8 min (peak memory 639 MiB).
+2026-12-19T17:37:09Z INFO Batch summary: considered=9 new=9 failed=0 left=0 stopped=none
+2026-12-19T17:37:09Z INFO Progress: 246,664 of 246,664 candidates recorded (100.0%).
